@@ -74,17 +74,17 @@ Cho phép gửi 1 gói tin đến nhiều client cùng tham gia group.
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5d2a875f-d9d1-47c3-a1a4-13a8ee557dff" alt="Screenshot 2025-09-18 183912" width="800"/>
+  <img src="https://github.com/user-attachments/assets/cb3d117d-ff18-4dee-86b9-8135a0fbd818" alt="Screenshot 2025-10-01 152904" width="800"/>
 </p>
 <p align="center">
-  <em> Hình 3: Hình ảnh chat của các phòngphòng  - </em>
+  <em> Hình 3: Hình ảnh chat của các phòng  - </em>
 </p>
 
 <p align="center">
   <img src="picture/Screenshot 2025-09-16 140708.png" alt="" width="800"/>
 </p>
 <p align="center">
-  <em> Hình 5: Lịch sử chat  - </em>
+  <em> Hình 5: Gửi ảnh từ phòng chat - </em>
 </p>
 
 ## 📝 4. Các bước cài đặt
